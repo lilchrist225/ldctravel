@@ -1,0 +1,478 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LDCTravel - Découvrez l'Afrique de l'Ouest</title>
+    
+    <!-- Google Fonts (Poppins pour le texte, Dancing Script pour le titre stylisé) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400;700&family=Poppins:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- FontAwesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Notre CSS Personnalisé -->
+    <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+
+    <!-- Navigation -->
+    <nav id="navbar">
+        <div class="container nav-container">
+            <div class="logo">
+                <a href="#">LDC<span>TRAVEL</span></a>
+            </div>
+            <div class="nav-links">
+                <ul>
+                    <li><a href="#" class="active">Accueil</a></li>
+                    <li><a href="#">Destinations</a></li>
+                    <li><a href="#">Expériences</a></li>
+                    <li><a href="#">Hébergements</a></li>
+                    <li><a href="#">Contact</a></li>
+                </ul>
+            </div>
+            <div class="nav-icons">
+                <i class="fas fa-search"></i>
+                <div class="hamburger">
+                    <i class="fas fa-bars"></i>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Slider (Carrousel) -->
+    <header class="hero-slider">
+        <div class="slide active" style="background-image: url('https://images.unsplash.com/photo-1516026672322-bc52d61a55d5?q=80&w=1920&auto=format&fit=crop');">
+            <div class="hero-overlay"></div>
+            <div class="container hero-content">
+                <span class="subtitle">Bienvenue au Ghana</span>
+                <h1>Explorez la Nature <br>Sauvage et Pure.</h1>
+                <div class="hero-btns">
+                    <a href="#" class="btn btn-primary">Réserver</a>
+                    <a href="#" class="btn btn-outline">Voir la Vidéo</a>
+                </div>
+            </div>
+        </div>
+        <div class="slide" style="background-image: url('https://images.unsplash.com/photo-1543965765-59a92a7e2683?q=80&w=1920&auto=format&fit=crop');">
+            <div class="hero-overlay"></div>
+            <div class="container hero-content">
+                <span class="subtitle">Histoire & Héritage</span>
+                <h1>Plongez au Cœur <br>des Traditions.</h1>
+                <div class="hero-btns">
+                    <a href="#" class="btn btn-primary">Découvrir</a>
+                </div>
+            </div>
+        </div>
+        <div class="slide" style="background-image: url('https://images.unsplash.com/photo-1598616070259-27982865da02?q=80&w=1920&auto=format&fit=crop');">
+            <div class="hero-overlay"></div>
+            <div class="container hero-content">
+                <span class="subtitle">Villes Vibrantes</span>
+                <h1>L'Énergie d'Accra <br>Vous Attend.</h1>
+                <div class="hero-btns">
+                    <a href="#" class="btn btn-primary">Guide Urbain</a>
+                </div>
+            </div>
+        </div>
+
+        <!-- Contrôles du Slider -->
+        <button id="prevBtn"><i class="fas fa-chevron-left"></i></button>
+        <button id="nextBtn"><i class="fas fa-chevron-right"></i></button>
+    </header>
+
+    <!-- Section Destinations -->
+    <section class="destinations">
+        <div class="container">
+            <div class="section-header">
+                <h2>Nos Destinations Phares</h2>
+                <p>LDCTravel vous emmène dans les plus beaux endroits</p>
+                <div class="separator"></div>
+            </div>
+
+            <div class="grid-container">
+                <div class="card">
+                    <div class="card-img-wrapper">
+                        <img src="https://images.unsplash.com/photo-1523805009345-7448845a9e53?q=80&w=600&auto=format&fit=crop" alt="Safari">
+                    </div>
+                    <div class="card-content">
+                        <h3>Safari Mole</h3>
+                        <p>Rencontrez les éléphants en liberté.</p>
+                        <a href="#">Voir détails <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </div>
+                <div class="card">
+                    <div class="card-img-wrapper">
+                        <img src="https://images.unsplash.com/photo-1615471573287-17c87742262c?q=80&w=600&auto=format&fit=crop" alt="Chutes">
+                    </div>
+                    <div class="card-content">
+                        <h3>Chutes de Wli</h3>
+                        <p>La plus haute cascade d'Afrique de l'Ouest.</p>
+                        <a href="#">Voir détails <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </div>
+                <div class="card">
+                    <div class="card-img-wrapper">
+                        <img src="https://images.unsplash.com/photo-1469854523086-cc02fe5d8800?q=80&w=600&auto=format&fit=crop" alt="Culture">
+                    </div>
+                    <div class="card-content">
+                        <h3>Culture Ashanti</h3>
+                        <p>Le cœur du royaume historique.</p>
+                        <a href="#">Voir détails <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section Tour Categories (Style Spécial demandé) -->
+    <section class="tour-categories">
+        <div class="container">
+            <div class="cat-header">
+                <span class="script-title">Wonderful Places For You</span>
+                <h2>Tour Categories</h2>
+            </div>
+
+            <div class="categories-grid">
+                <!-- Item 1 : Nature (Incliné gauche) -->
+                <div class="cat-item rotate-left">
+                    <div class="cat-img">
+                        <img src="https://images.unsplash.com/photo-1596484552834-6a58f850e0a1?q=80&w=600&auto=format&fit=crop" alt="Nature">
+                    </div>
+                    <h3>Nature</h3>
+                    <a href="#" class="see-more">See More</a>
+                </div>
+
+                <!-- Item 2 : Heritage -->
+                <div class="cat-item">
+                    <div class="cat-img">
+                        <img src="https://images.unsplash.com/photo-1576682342869-62b049558e19?q=80&w=600&auto=format&fit=crop" alt="Heritage">
+                    </div>
+                    <h3>Heritage</h3>
+                    <a href="#" class="see-more">See More</a>
+                </div>
+
+                <!-- Item 3 : Culture -->
+                <div class="cat-item">
+                    <div class="cat-img">
+                        <img src="https://images.unsplash.com/photo-1530984601209-730a14e3e77e?q=80&w=600&auto=format&fit=crop" alt="Culture">
+                    </div>
+                    <h3>Culture</h3>
+                    <a href="#" class="see-more">See More</a>
+                </div>
+
+                <!-- Item 4 : Ecotourism -->
+                <div class="cat-item">
+                    <div class="cat-img">
+                        <img src="https://images.unsplash.com/photo-1557050543-4d5f4e07ef46?q=80&w=600&auto=format&fit=crop" alt="Ecotourism">
+                    </div>
+                    <h3>Ecotourism</h3>
+                    <a href="#" class="see-more">See More</a>
+                </div>
+
+                <!-- Item 5 : Night Life (Incliné droite) -->
+                <div class="cat-item rotate-right">
+                    <div class="cat-img">
+                        <img src="https://images.unsplash.com/photo-1505883966967-30171594014e?q=80&w=600&auto=format&fit=crop" alt="Night Life">
+                    </div>
+                    <h3>Night Life</h3>
+                    <a href="#" class="see-more">See More</a>
+                </div>
+            </div>
+
+            <!-- Pagination Dots -->
+            <div class="cat-pagination">
+                <span class="dot"></span>
+                <span class="dot active"></span>
+                <span class="dot"></span>
+                <span class="dot"></span>
+                <span class="dot"></span>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section : Les 16 Régions -->
+    <section class="regions-section">
+        <div class="container">
+            <div class="section-header">
+                <h2>Les 16 Régions du Ghana</h2>
+                <p>Explorez la diversité culturelle et géographique de chaque territoire</p>
+                <div class="separator"></div>
+            </div>
+
+            <div class="regions-grid">
+                <!-- Carte 1 : Greater Accra -->
+                <div class="region-card">
+                    <div class="region-img">
+                        <img src="https://images.unsplash.com/photo-1606299045180-5e31b0df5b3c?q=80&w=600&auto=format&fit=crop" alt="Accra">
+                        <span class="region-capital"><i class="fas fa-map-marker-alt"></i> Accra</span>
+                    </div>
+                    <div class="region-info">
+                        <h3>Greater Accra</h3>
+                    </div>
+                </div>
+
+                <!-- Carte 2 : Ashanti -->
+                <div class="region-card">
+                    <div class="region-img">
+                        <img src="https://images.unsplash.com/photo-1599926993224-2c229e50c110?q=80&w=600&auto=format&fit=crop" alt="Kumasi">
+                        <span class="region-capital"><i class="fas fa-map-marker-alt"></i> Kumasi</span>
+                    </div>
+                    <div class="region-info">
+                        <h3>Ashanti Region</h3>
+                    </div>
+                </div>
+
+                <!-- Carte 3 : Central -->
+                <div class="region-card">
+                    <div class="region-img">
+                        <img src="https://images.unsplash.com/photo-1592398229946-19123350d08d?q=80&w=600&auto=format&fit=crop" alt="Cape Coast">
+                        <span class="region-capital"><i class="fas fa-map-marker-alt"></i> Cape Coast</span>
+                    </div>
+                    <div class="region-info">
+                        <h3>Central Region</h3>
+                    </div>
+                </div>
+
+                <!-- Carte 4 : Western -->
+                <div class="region-card">
+                    <div class="region-img">
+                        <img src="https://images.unsplash.com/photo-1585668225830-979a5509e0b2?q=80&w=600&auto=format&fit=crop" alt="Takoradi">
+                        <span class="region-capital"><i class="fas fa-map-marker-alt"></i> Takoradi</span>
+                    </div>
+                    <div class="region-info">
+                        <h3>Western Region</h3>
+                    </div>
+                </div>
+
+                <!-- Carte 5 : Volta -->
+                <div class="region-card">
+                    <div class="region-img">
+                        <img src="https://images.unsplash.com/photo-1629746582304-3433e1f09ee2?q=80&w=600&auto=format&fit=crop" alt="Ho">
+                        <span class="region-capital"><i class="fas fa-map-marker-alt"></i> Ho</span>
+                    </div>
+                    <div class="region-info">
+                        <h3>Volta Region</h3>
+                    </div>
+                </div>
+
+                <!-- Carte 6 : Eastern -->
+                <div class="region-card">
+                    <div class="region-img">
+                        <img src="https://images.unsplash.com/photo-1636641802086-7a8a4a6b8378?q=80&w=600&auto=format&fit=crop" alt="Koforidua">
+                        <span class="region-capital"><i class="fas fa-map-marker-alt"></i> Koforidua</span>
+                    </div>
+                    <div class="region-info">
+                        <h3>Eastern Region</h3>
+                    </div>
+                </div>
+
+                <!-- Carte 7 : Northern -->
+                <div class="region-card">
+                    <div class="region-img">
+                        <img src="https://images.unsplash.com/photo-1547995886-5a07d427a245?q=80&w=600&auto=format&fit=crop" alt="Tamale">
+                        <span class="region-capital"><i class="fas fa-map-marker-alt"></i> Tamale</span>
+                    </div>
+                    <div class="region-info">
+                        <h3>Northern Region</h3>
+                    </div>
+                </div>
+
+                <!-- Carte 8 : Upper East -->
+                <div class="region-card">
+                    <div class="region-img">
+                        <img src="https://images.unsplash.com/photo-1602088237970-39cb7832d095?q=80&w=600&auto=format&fit=crop" alt="Bolgatanga">
+                        <span class="region-capital"><i class="fas fa-map-marker-alt"></i> Bolgatanga</span>
+                    </div>
+                    <div class="region-info">
+                        <h3>Upper East</h3>
+                    </div>
+                </div>
+
+                <!-- NOTE: J'ai mis 8 régions pour l'exemple esthétique. 
+                     Tu peux dupliquer les blocs "region-card" pour ajouter les 8 autres :
+                     Western North, North East, Savannah, Upper West, Bono, Bono East, Ahafo, Oti. -->
+            </div>
+            
+            <!-- Bouton Voir Tout (Optionnel) -->
+            <div class="regions-footer text-center" style="margin-top: 40px;">
+                <a href="#" class="btn btn-outline" style="color: var(--dark-text); border-color: var(--dark-text);">Voir toutes les 16 régions</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Info Banner -->
+    <section class="info-banner">
+        <div class="container info-grid">
+            <div class="info-item">
+                <i class="fas fa-plane-departure"></i>
+                <h4>Voyages Sur Mesure</h4>
+            </div>
+            <div class="info-item">
+                <i class="fas fa-shield-alt"></i>
+                <h4>Sécurité Garantie</h4>
+            </div>
+            <div class="info-item">
+                <i class="fas fa-headset"></i>
+                <h4>Support 24/7</h4>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section : Conseils de Voyage & Essentiels -->
+    <section class="essentials-section">
+        <div class="container">
+            <div class="section-header">
+                <h2>Informations Essentielles</h2>
+                <p>Tout ce qu'il faut savoir pour préparer votre voyage au Ghana</p>
+                <div class="separator"></div>
+            </div>
+
+            <div class="essentials-grid">
+                <!-- Carte 1 : Visa & Passeport -->
+                <div class="info-card">
+                    <div class="icon-box">
+                        <i class="fas fa-passport"></i>
+                    </div>
+                    <h3>Visa & Passeport</h3>
+                    <p>Le visa est obligatoire pour la plupart des non-résidents (sauf CEDEAO). Un passeport valide au moins 6 mois est requis.</p>
+                </div>
+
+                <!-- Carte 2 : Climat -->
+                <div class="info-card">
+                    <div class="icon-box">
+                        <i class="fas fa-cloud-sun"></i>
+                    </div>
+                    <h3>Climat Tropical</h3>
+                    <p>Le Ghana est un pays tropical chaud. Prévoyez des vêtements légers en coton, des lunettes de soleil et de bonnes chaussures de marche.</p>
+                </div>
+
+                <!-- Carte 3 : Monnaie -->
+                <div class="info-card">
+                    <div class="icon-box">
+                        <i class="fas fa-money-bill-wave"></i>
+                    </div>
+                    <h3>Monnaie (Cedi)</h3>
+                    <p>La monnaie est le Cedi (GHS). Les devises étrangères peuvent être changées dans les banques et bureaux de change (Forex).</p>
+                </div>
+
+                <!-- Carte 4 : Santé & Urgences -->
+                <div class="info-card">
+                    <div class="icon-box">
+                        <i class="fas fa-hospital-alt"></i>
+                    </div>
+                    <h3>Santé & Urgences</h3>
+                    <p>Urgences : 999. Hôpitaux modernes disponibles à Accra (Korle Bu, Ridge). Assurance voyage recommandée.</p>
+                </div>
+
+                <!-- Carte 5 : Électricité -->
+                <div class="info-card">
+                    <div class="icon-box">
+                        <i class="fas fa-plug"></i>
+                    </div>
+                    <h3>Électricité</h3>
+                    <p>220/240 volts. Les prises sont généralement de type britannique (3 broches rectangulaires). Un adaptateur est conseillé.</p>
+                </div>
+
+                <!-- Carte 6 : Transport -->
+                <div class="info-card">
+                    <div class="icon-box">
+                        <i class="fas fa-plane-arrival"></i>
+                    </div>
+                    <h3>Arrivée & Transport</h3>
+                    <p>Vols internationaux via Delta, British Airways, etc. Uber et Bolt fonctionnent très bien à Accra pour vos déplacements.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section : Newsletter -->
+    <section class="newsletter-section">
+        <div class="newsletter-bg"></div> <!-- Image de fond sombre -->
+        <div class="container newsletter-content">
+            <div class="news-text">
+                <h2>Restez Informé</h2>
+                <p>Recevez nos dernières offres et guides de voyage exclusifs.</p>
+            </div>
+            <form class="news-form" onsubmit="event.preventDefault(); alert('Merci pour votre inscription !');">
+                <input type="email" placeholder="Votre adresse email" required>
+                <button type="submit" class="btn btn-primary">S'abonner <i class="fas fa-paper-plane"></i></button>
+            </form>
+        </div>
+    </section>
+
+    <!-- Nouveau Footer (Mise à jour complète) -->
+    <footer>
+        <div class="container footer-content">
+            <!-- Colonne 1 : À propos -->
+            <div class="footer-col">
+                <div class="logo" style="margin-bottom: 20px;">
+                    <a href="#" style="font-size: 24px; font-weight:800; color:#fff;">LDC<span>TRAVEL</span></a>
+                </div>
+                <p>Explorez le Ghana, terre de culture, de patrimoine et de chaleur. Découvrez une nature pure et une hospitalité légendaire. Akwaaba !</p>
+                <div class="social-links" style="margin-top: 20px;">
+                    <a href="#"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#"><i class="fab fa-twitter"></i></a>
+                    <a href="#"><i class="fab fa-youtube"></i></a>
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                </div>
+            </div>
+
+            <!-- Colonne 2 : Liens Expérience -->
+            <div class="footer-col">
+                <h3>Expériences</h3>
+                <ul>
+                    <li><a href="#">Parapente à Kwahu</a></li>
+                    <li><a href="#">Mois du Patrimoine</a></li>
+                    <li><a href="#">Semaine du Chocolat</a></li>
+                    <li><a href="#">MICE Ghana</a></li>
+                    <li><a href="#">Visites de Ville</a></li>
+                    <li><a href="#">#DecemberInGH</a></li>
+                </ul>
+            </div>
+
+            <!-- Colonne 3 : Contact -->
+            <div class="footer-col">
+                <h3>Contactez-nous</h3>
+                <ul class="contact-list">
+                    <li>
+                        <i class="fas fa-phone-alt"></i>
+                        <span>+233 (0) 302 985 069</span>
+                    </li>
+                    <li>
+                        <i class="fas fa-envelope"></i>
+                        <span>info@ldctravel.com</span>
+                    </li>
+                    <li>
+                        <i class="fas fa-map-marker-alt"></i>
+                        <span>South Ridge, Accra, Ghana</span>
+                    </li>
+                </ul>
+            </div>
+
+            <!-- Colonne 4 : Galerie Instagram (Simulée) -->
+            <div class="footer-col">
+                <h3>Galerie</h3>
+                <div class="footer-gallery">
+                    <img src="https://images.unsplash.com/photo-1543965765-59a92a7e2683?q=80&w=150&auto=format&fit=crop" alt="Gallery 1">
+                    <img src="https://images.unsplash.com/photo-1516026672322-bc52d61a55d5?q=80&w=150&auto=format&fit=crop" alt="Gallery 2">
+                    <img src="https://images.unsplash.com/photo-1598616070259-27982865da02?q=80&w=150&auto=format&fit=crop" alt="Gallery 3">
+                    <img src="https://images.unsplash.com/photo-1523805009345-7448845a9e53?q=80&w=150&auto=format&fit=crop" alt="Gallery 4">
+                    <img src="https://images.unsplash.com/photo-1615471573287-17c87742262c?q=80&w=150&auto=format&fit=crop" alt="Gallery 5">
+                    <img src="https://images.unsplash.com/photo-1469854523086-cc02fe5d8800?q=80&w=150&auto=format&fit=crop" alt="Gallery 6">
+                </div>
+            </div>
+        </div>
+
+        <div class="copyright">
+            <p>&copy; 2025 LDCTravel. Tous droits réservés.</p>
+        </div>
+    </footer>
+
+    <!-- Bouton Retour en haut -->
+    <button id="scrollTopBtn"><i class="fas fa-arrow-up"></i></button>
+
+    <!-- Notre Script JS -->
+    <script src="/script.js"></script>
+</body>
+</html>
